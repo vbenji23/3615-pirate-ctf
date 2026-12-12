@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3615 PIRATE — CTF Minitel 1986</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top">
+  <h1>3615 PIRATE</h1>
+  <p>Paris, hiver 1986. On raconte qu'un pirate, « le Fantôme », cache un serveur introuvable quelque part sur le réseau Télétel. Ton Minitel, ta curiosité, et rien d'autre.</p>
+</header>
+
+<main class="layout">
+  <section class="minitel" aria-label="Terminal Minitel">
+    <div class="bezel">
+      <div id="screen" class="screen" tabindex="0" aria-live="polite"></div>
+    </div>
+    <div class="brand">MINITEL 1 &middot; PTT</div>
+    <div class="keys" id="keys">
+      <button data-k="SOMMAIRE">Sommaire</button>
+      <button data-k="ANNULATION">Annulation</button>
+      <button data-k="RETOUR">Retour</button>
+      <button data-k="REPETITION">Répétition</button>
+      <button data-k="GUIDE">Guide</button>
+      <button data-k="CORRECTION">Correction</button>
+      <button data-k="SUITE">Suite</button>
+      <button data-k="ENVOI" class="envoi">Envoi</button>
+      <button data-k="CNX" class="cnx">Connexion/Fin</button>
+    </div>
+    <p class="legend">Clavier : Entrée = ENVOI · Retour arrière = CORRECTION · Échap = ANNULATION · F1 = GUIDE · Page↓ = SUITE · Page↑ = RETOUR · Début = SOMMAIRE · F9 = CONNEXION/FIN</p>
+  </section>
+
+  <aside class="carnet" aria-label="Carnet du pirate">
+    <h2>Carnet du pirate</h2>
+    <p class="score"><span id="score">0</span> / 10 drapeaux</p>
+    <form id="flagForm" autocomplete="off">
+      <input id="flagInput" placeholder="PIRATE{...}" spellcheck="false">
+      <button type="submit">Valider</button>
+    </form>
+    <p id="flagMsg" class="flagmsg"></p>
+    <ol id="flagList" class="flaglist"></ol>
+    <button id="reset" class="reset">Effacer ma progression</button>
+  </aside>
+</main>
+
+<footer class="foot">Projet d'entraînement à la cybersécurité. Tout est fictif et tourne dans ton navigateur : aucun vrai serveur n'est visé.</footer>
+
+<script src="js/data.js"></script>
+<script src="js/flags.js"></script>
+<script src="js/sha256.js"></script>
+<script src="js/minitel.js"></script>
+<script src="js/carnet.js"></script>
+</body>
+</html>
