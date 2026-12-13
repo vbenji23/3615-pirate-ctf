@@ -6,7 +6,7 @@ Un CTF rétro jouable dans le navigateur : tu es devant un **Minitel 1** simulé
 
 ## Jouer
 
-- En ligne : activer GitHub Pages sur la branche `main` puis ouvrir la page du dépôt.
+- En ligne : activer GitHub Pages sur la branche `main` puis ouvrir la page du dépôt. https://vbenji23.github.io/3615-pirate-ctf/
 - En local : ouvrir `index.html` dans un navigateur, aucun serveur nécessaire.
 
 Allume le Minitel avec **CONNEXION/FIN** (ou F9), compose un numéro, puis valide avec **ENVOI** (Entrée).
